@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Kelompok</title>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f9f9f9; color: #333;
+    }
+    nav {
+      background: #333; padding: 1rem;
+      position: sticky; top: 0; z-index: 100;
+    }
+    nav ul {
+      margin: 0; padding: 0; display: flex;
+      justify-content: center; list-style: none;
+    }
+    nav ul li { margin: 0 1rem; }
+    nav ul li a {
+      color: white; text-decoration: none; font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover { color: #4a90e2; }
+    header {
+      background: #4a90e2; color: white;
+      text-align: center; padding: 4rem 1rem;
+    }
+    header h1 { font-size: 2.5rem; margin: 0; }
+    header p { font-size: 1.2rem; margin: 0.5rem 0 0; }
+    section { padding: 2rem; max-width: 1000px; margin: auto; }
+    .container {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: white; border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center; padding: 1.5rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card img {
+      width: 120px; height: 120px; border-radius: 50%;
+      object-fit: cover; margin-bottom: 1rem;
+    }
+    .card:hover {
+      transform: scale(1.05) translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .contact, .video {
+      background: #fff; border-radius: 12px;
+      padding: 2rem; box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center; margin-top: 2rem;
+    }
+    video {
+      width: 100%; max-width: 700px; border-radius: 12px;
+      margin-top: 1rem;
+    }
+    footer {
+      text-align: center; padding: 1rem;
+      background: #eee; margin-top: 2rem; font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigasi -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <header id="home">
+    <h1>Portofolio Kelompok</h1>
+    <p>Hasil Karya</p>
+  </header>
+
+  <!-- About Section -->
+  <section id="About">
+    <h2 style="text-align:center;">Anggota kolompok teknologi</h2>
+    <div class="container">
+      <div class="card">
+        <img src="images/ilmi.jpeg" alt="ilmi.jpeg">
+        <h2>AHMAD ILMI</h2>
+        <p>Berkolaborasi, Berinovasi, dan Berkarya</p>
+      </div>
+      <div class="card">
+        <img src="images/riza.jpeg" alt="riza.jpeg">
+        <h2>RIZA</h2>
+        <p>Tidak Ada Masa Depan Yang Cerah,Jika Semuanya Tidak Dimulai Dari yang Susah </p>
+      </div>
+      <div class="card">
+        <img src="images/maulana.jpeg" alt="maulana.jpeg">
+        <h2>AHMAD MAULANA</h2>
+        <p>Tidak Ada Sukses Tanpa Menjalani Proses, Gagal Boleh Nyerah Jangan</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section id="video">
+    <h2 style="text-align:center;">Video cinematic proyek</h2>
+    <div class="demo">
+      <p>Video cinematic proyek smart lamp:</p>
+      <video controls>
+        <source src="video/demo.mp4" type="video/mp4">
+        Browser kamu tidak mendukung pemutar video.
+      </video>
+      <p>Video cinematic proyek scan rfid:</p>
+      <video controls>
+        <source src="video/scan rfid.mp4" type="video/mp4">
+        Browser kamu tidak mendukung pemutar video.
+      </video>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2 style="text-align:center;">Kontak Kami</h2>
+    <div class="contact">
+      <p>📧 Email: kelompok2Teknologi.com</p>
+      <p>📱 WhatsApp: 085251771106-089603711213-085751541209</p>
+      <p>📍 Lokasi: Kelas 12 -Jurusan TKJ - Sekolah SMKS SHALATIYAH BITIIN</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Kelompok2 Kelas 12 TKJ SMKS SHLATIYAH BITIN - BERSAMA KAMI SUKSESKAN MASA DEPAN
+  </footer>
+</body>
+</html>
